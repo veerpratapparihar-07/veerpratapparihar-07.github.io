@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.veerpratapparihar_07.twa",
-        "sha256_cert_fingerprints": ["AA:33:B1:38:85:D6:AE:EB:F9:7B:BE:B2:74:1A:8F:F1:3F:46:94:95:51:74:73:D8:79:54:52:77:BD:85:C5:F8"]
-      }
-    }]
